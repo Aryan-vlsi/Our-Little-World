@@ -1,0 +1,30 @@
+Our-Little-World/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+└── assets/
+    ├── meet-01.jpg
+    ├── meet-02.jpg
+    ├── diwali-01.jpg
+    ├── diwali-02.jpg
+    ├── diwali-03.jpg
+    ├── diwali-04.jpg
+    ├── diwali-05.jpg
+    ├── diwali-06.jpg
+    ├── metro-01.jpg
+    ├── metro-02.jpg
+    ├── metro-03.jpg
+    ├── meet-candid.mp4
+    ├── birthday-cake.jpg
+    ├── birthday-gift.jpg
+    ├── birthday-silly-01.jpg
+    ├── birthday-silly-02.jpg
+    ├── birthday-silly-03.jpg
+    ├── birthday-silly-04.jpg
+    ├── birthday-silly-05.jpg
+    ├── birthday-silly-06.jpg
+    ├── birthday-silly-07.jpg
+    ├── softlaunch-kiss.jpg
+    └── softlaunch-hand.jpg
